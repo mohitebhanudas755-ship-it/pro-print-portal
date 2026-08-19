@@ -1,0 +1,275 @@
+[27-May-2026 15:38:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:11 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:22 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:23 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:28 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:37 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/includes/config.php on line 19
+[27-May-2026 15:38:37 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/sqiqejmc/public_html/register.php on line 147
+[24-Jun-2026 23:34:53 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 00:00:51 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 01:45:10 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 01:49:28 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 03:46:48 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 03:50:56 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 04:22:06 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 04:49:51 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 04:51:24 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 05:48:46 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 05:59:23 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 06:38:15 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 07:51:15 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 07:58:31 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 07:59:56 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 13:30:54 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[25-Jun-2026 13:30:54 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 13:30:54 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 13:30:54 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 13:31:02 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 13:31:15 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 13:31:26 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 13:31:34 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 13:31:41 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 09:01:29 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 09:07:54 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 09:52:47 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 10:06:20 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 10:30:15 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 10:52:15 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 10:53:59 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 11:27:42 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 11:37:16 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 17:08:37 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[25-Jun-2026 17:08:37 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 17:08:37 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 17:08:37 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 17:08:54 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 17:09:17 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 17:09:24 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 17:09:30 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 17:09:41 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 17:09:47 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 17:10:06 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 11:56:01 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 12:18:03 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 13:47:26 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 15:48:56 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 15:50:52 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 16:27:22 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 21:58:09 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[25-Jun-2026 21:58:09 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 21:58:09 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 21:58:09 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 21:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $websiteUrl in /home/goodprintportal/public_html/login.php on line 27
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $webname in /home/goodprintportal/public_html/login.php on line 30
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/login.php on line 41
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/login.php on line 42
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/login.php on line 43
+[25-Jun-2026 21:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $whatsapp_url in /home/goodprintportal/public_html/login.php on line 74
+[25-Jun-2026 17:38:10 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 19:39:59 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 19:42:00 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 19:59:40 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 20:14:29 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 21:27:21 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[25-Jun-2026 21:51:10 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 00:03:46 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 01:36:54 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 02:11:41 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 02:15:19 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 02:19:14 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 02:54:49 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 03:00:00 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 03:01:31 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[26-Jun-2026 03:08:21 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 175
+[27-Jul-2026 13:41:49 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:51 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[27-Jul-2026 13:41:52 Asia/Kolkata] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/goodprintportal/public_html/includes/config.php on line 19
+[31-Jul-2026 00:04:32 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 180
+[31-Jul-2026 02:52:01 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 180
+[31-Jul-2026 05:58:39 UTC] PHP Deprecated:  Optional parameter $url declared before required parameter $time is implicitly treated as a required parameter in /home/goodprintportal/public_html/includes/config.php on line 222
+[01-Aug-2026 07:11:34 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[01-Aug-2026 07:11:34 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[01-Aug-2026 07:11:34 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[01-Aug-2026 07:11:34 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[01-Aug-2026 11:19:16 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[01-Aug-2026 11:19:21 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[01-Aug-2026 11:19:29 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[01-Aug-2026 11:20:06 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[01-Aug-2026 11:20:06 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[01-Aug-2026 11:20:06 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[01-Aug-2026 11:20:06 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 08:47:04 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[02-Aug-2026 08:47:04 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 08:47:04 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 08:47:04 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 13:42:15 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 201
+[02-Aug-2026 13:42:15 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 13:42:15 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 13:42:15 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 203
+[02-Aug-2026 13:42:20 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[02-Aug-2026 13:42:27 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[02-Aug-2026 14:12:17 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[02-Aug-2026 14:12:20 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[02-Aug-2026 21:52:54 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 265
+[03-Aug-2026 11:08:24 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[03-Aug-2026 11:08:24 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 11:08:24 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 11:08:24 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 11:11:00 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:11:05 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:11:12 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:11:14 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:11:17 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:13:37 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:13:51 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:14:34 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:14:36 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:14:45 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:14:52 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:14:54 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:18:02 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:18:13 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:18:15 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:20:43 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:20:49 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:20:55 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[03-Aug-2026 11:21:18 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[03-Aug-2026 11:21:18 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 11:21:18 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 11:21:18 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 21:52:06 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[03-Aug-2026 21:52:06 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 21:52:06 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[03-Aug-2026 21:52:06 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[05-Aug-2026 11:09:13 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[05-Aug-2026 11:09:13 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[05-Aug-2026 11:09:13 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[05-Aug-2026 11:09:13 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[05-Aug-2026 13:52:09 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[06-Aug-2026 11:14:28 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[06-Aug-2026 11:14:28 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 11:14:28 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 11:14:28 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 15:27:38 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[06-Aug-2026 15:27:38 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 15:27:38 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 15:27:38 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 16:10:47 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_stmt_get_result() in /home/goodprintportal/public_html/forget.php:92
+Stack trace:
+#0 {main}
+  thrown in /home/goodprintportal/public_html/forget.php on line 92
+[06-Aug-2026 21:42:35 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[06-Aug-2026 21:42:35 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 21:42:35 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[06-Aug-2026 21:42:35 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 10:58:00 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[07-Aug-2026 10:58:00 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 10:58:00 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 10:58:00 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 11:52:11 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[07-Aug-2026 20:58:43 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_stmt_get_result() in /home/goodprintportal/public_html/forget.php:92
+Stack trace:
+#0 {main}
+  thrown in /home/goodprintportal/public_html/forget.php on line 92
+[07-Aug-2026 20:59:13 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[07-Aug-2026 20:59:21 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_stmt_get_result() in /home/goodprintportal/public_html/activate.php:264
+Stack trace:
+#0 {main}
+  thrown in /home/goodprintportal/public_html/activate.php on line 264
+[07-Aug-2026 20:59:28 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_stmt_get_result() in /home/goodprintportal/public_html/activate.php:264
+Stack trace:
+#0 {main}
+  thrown in /home/goodprintportal/public_html/activate.php on line 264
+[07-Aug-2026 20:59:30 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[07-Aug-2026 21:00:13 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[07-Aug-2026 21:00:13 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 21:00:13 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[07-Aug-2026 21:00:13 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 06:40:06 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[08-Aug-2026 06:40:06 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 06:40:06 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 06:40:06 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 20:55:33 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[08-Aug-2026 20:56:20 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[08-Aug-2026 20:56:20 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 20:56:20 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[08-Aug-2026 20:56:20 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:15:37 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[09-Aug-2026 08:15:37 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:15:37 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:15:37 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:27:24 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 238
+[09-Aug-2026 08:27:24 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:27:24 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 08:27:24 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 16:52:42 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[09-Aug-2026 16:52:42 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 16:52:42 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 16:52:42 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 16:54:25 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[09-Aug-2026 18:28:48 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[09-Aug-2026 18:28:48 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 18:28:48 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[09-Aug-2026 18:28:48 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[10-Aug-2026 17:43:23 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/register.php on line 238
+[10-Aug-2026 17:43:23 Asia/Kolkata] PHP Warning:  Undefined variable $whatsappurl in /home/goodprintportal/public_html/register.php on line 240
+[10-Aug-2026 17:43:23 Asia/Kolkata] PHP Warning:  Undefined variable $whapikey in /home/goodprintportal/public_html/register.php on line 240
+[10-Aug-2026 17:43:23 Asia/Kolkata] PHP Warning:  Undefined variable $whsender in /home/goodprintportal/public_html/register.php on line 240
+[10-Aug-2026 22:50:52 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[10-Aug-2026 23:19:32 Asia/Kolkata] PHP Warning:  Undefined variable $websiteName in /home/goodprintportal/public_html/activate.php on line 294
+[11-Aug-2026 14:23:53 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/register.php on line 237
+[11-Aug-2026 14:23:53 Asia/Kolkata] PHP Notice:  Undefined variable: whatsappurl in /home/goodprintportal/public_html/register.php on line 239
+[11-Aug-2026 14:23:53 Asia/Kolkata] PHP Notice:  Undefined variable: whapikey in /home/goodprintportal/public_html/register.php on line 239
+[11-Aug-2026 14:23:53 Asia/Kolkata] PHP Notice:  Undefined variable: whsender in /home/goodprintportal/public_html/register.php on line 239
+[11-Aug-2026 15:52:00 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 292
+[11-Aug-2026 17:50:49 Asia/Kolkata] PHP Notice:  Undefined variable: websiteName in /home/goodprintportal/public_html/activate.php on line 292
